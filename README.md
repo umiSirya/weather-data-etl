@@ -1,4 +1,4 @@
-# Week 7: Weather Data ETL Pipeline
+# Weather Data ETL Pipeline
 
 ## Project Overview
 This project builds a basic ETL (Extract, Transform, Load) pipeline that pulls real-time weather data for multiple African cities and prepares it for analysis. 
