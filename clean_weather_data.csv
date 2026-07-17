@@ -1,0 +1,6 @@
+city,country,temperature_c,feels_like_c,humidity_pct,weather_condition,weather_description,wind_speed_mps,retrieved_at_utc
+Nairobi,KE,21.66,21.4,58,Rain,light rain,2.1,2026-07-17 12:50:00+00:00
+Lagos,NG,24.49,25.34,90,Rain,moderate rain,4.27,2026-07-17 12:45:00+00:00
+Cairo,EG,37.66,35.34,15,Clear,clear sky,3.0,2026-07-17 12:49:04+00:00
+Johannesburg,ZA,21.22,19.97,22,Clear,clear sky,3.19,2026-07-17 12:52:59+00:00
+Accra,GH,25.22,25.81,77,Clouds,overcast clouds,3.39,2026-07-17 12:50:10+00:00
